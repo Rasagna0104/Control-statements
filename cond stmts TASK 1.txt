@@ -1,0 +1,34 @@
+
+
+package statements;
+import java.util.Scanner;
+public class ElectricityBillDiscount {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("6000");
+		int bill= 6000;
+		int Discount =1200;
+		int finalbill=4800;
+		if(bill>5000)
+		{
+			Discount=bill*20/100;
+		}
+		else if(bill>=3000&&bill>=5000)
+		{
+			Discount=bill*10/100;
+		}
+		else
+			
+		{
+			Discount=0;
+		}
+		int Finalbill=bill-Discount;
+		System.out.println("bill="+bill);
+		System.out.println("Discount="+Discount);
+		System.out.println("Finalbill="+Finalbill);
+		sc.close();
+	}
+
+}
+
+
