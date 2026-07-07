@@ -1,0 +1,35 @@
+package statements;
+import java.util.Scanner;
+public class EmployeeBonusCalculator {
+
+	public static void main(String[] args) {
+     Scanner sc=new Scanner(System.in);
+      System.out.println("Salary");
+      double Salary=45000;
+      double Bonus=0;
+      double total;
+      if(Salary>50000)
+      {
+    	 Bonus=Salary*10/100;  
+      }
+      else if(Salary>=30000&&Salary<=50000)
+      {
+    	Bonus=Salary*10/100;  
+      }
+      else if(Salary<=30000)
+      {
+    	 Bonus=Salary*5/100;
+    	 
+      }
+      else
+      {
+      Bonus=Salary*5/100;
+      }
+      total=Salary+Bonus;
+      System.out.println("Salary="+Salary);
+      System.out.println("Bonus="+Bonus);
+      System.out.println("total="+total);
+	}
+
+}
+
